@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated experiment artifacts
+model_logs/
+cnn_lstm_tuning_results/
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pkl
+*.pickle
+
+# Archived notebooks and rendered code copies
+.archived/
+PDF version of codes/
+
+# Local configuration and environment
+.env
+.env.*
+*.local
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Generic outputs
+*.log
+logs/
+outputs/
